@@ -4,10 +4,33 @@
  */
 package modelo;
 
+import java.util.ArrayList;
+
 /**
  *
  * @author javim
  */
 public class Capitulo {
+    
+    private String objetivo;
+    private String imagen;
+    
+    private ArrayList<Actividad> actividades = new ArrayList<>();
+    
+    //Métodos Getters
+    public String getObjetivo() {
+        return objetivo;
+    }
+
+    public String getImagen() {
+        return imagen;
+    }
+    
+    public int puntajeMaximo(){
+        int total = 0;
+        
+        return total;
+    }
+    
     
 }
