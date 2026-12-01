@@ -68,14 +68,16 @@ public class PanelAcercaDe extends JPanel {
             .addGroup(panelContenidoLayout.createSequentialGroup()
                 .addGap(16, 16, 16)
                 .addComponent(txtAyuda, javax.swing.GroupLayout.PREFERRED_SIZE, 353, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 16, Short.MAX_VALUE))
+                .addGap(0, 30, Short.MAX_VALUE))
         );
 
         scrollContenido.setViewportView(panelContenido);
 
         btnMenu.setFont(new java.awt.Font("SansSerif", 1, 15)); // NOI18N
         btnMenu.setForeground(new java.awt.Color(22, 45, 65));
-        btnMenu.setText("Menú principal");
+        btnMenu.setIcon(new javax.swing.ImageIcon(getClass().getResource("/buttoms/iconMenu.png"))); // NOI18N
+        btnMenu.setBorder(null);
+        btnMenu.setContentAreaFilled(false);
         btnMenu.setFocusPainted(false);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
@@ -105,10 +107,10 @@ public class PanelAcercaDe extends JPanel {
                 .addGap(12, 12, 12)
                 .addComponent(lblSubtitulo)
                 .addGap(12, 12, 12)
-                .addComponent(scrollContenido, 0, 420, Short.MAX_VALUE)
-                .addGap(12, 12, 12)
-                .addComponent(btnMenu, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(24, 24, 24))
+                .addComponent(scrollContenido, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(btnMenu)
+                .addGap(12, 12, 12))
         );
     }// </editor-fold>//GEN-END:initComponents
 

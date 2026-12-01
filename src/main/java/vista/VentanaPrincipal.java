@@ -3,33 +3,43 @@ package vista;
 import javax.swing.*;
 
 public class VentanaPrincipal extends JFrame {
+
     // Constructor sin parámetros para el diseñador gráfico de NetBeans.
     public VentanaPrincipal() {
         initComponents();
+        setSize(1100, 600);
+        setMinimumSize(new java.awt.Dimension(1000, 600));
+        setLocationRelativeTo(null);
     }
 
     public VentanaPrincipal(Runnable cerrar) {
         this();
         setLocationRelativeTo(null);
         addWindowListener(new java.awt.event.WindowAdapter() {
-            @Override public void windowClosing(java.awt.event.WindowEvent e) {
+            @Override
+            public void windowClosing(java.awt.event.WindowEvent e) {
                 cerrar.run();
             }
         });
     }
+
     public void mostrar(JPanel panel) {
         setContentPane(panel);
         revalidate();
         repaint();
     }
+
     public void aviso(String mensaje) {
         JOptionPane.showMessageDialog(this, mensaje, "Navega Seguro", JOptionPane.INFORMATION_MESSAGE);
     }
+
     public boolean confirmar(String mensaje) {
         return JOptionPane.showConfirmDialog(this, mensaje, "Confirmar", JOptionPane.YES_NO_OPTION) == JOptionPane.YES_OPTION;
     }
 
-    /** Código generado para el formulario. Modificar desde la pestaña Design. */
+    /**
+     * Código generado para el formulario. Modificar desde la pestaña Design.
+     */
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {

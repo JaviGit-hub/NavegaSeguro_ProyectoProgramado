@@ -183,28 +183,43 @@ public class PanelContenido extends JPanel {
 
         btnMenu.setFont(new java.awt.Font("SansSerif", 1, 15)); // NOI18N
         btnMenu.setForeground(new java.awt.Color(22, 45, 65));
-        btnMenu.setText("Menú");
+        btnMenu.setIcon(new javax.swing.ImageIcon(getClass().getResource("/buttoms/iconMenu.png"))); // NOI18N
+        btnMenu.setToolTipText("");
+        btnMenu.setBorder(null);
+        btnMenu.setBorderPainted(false);
+        btnMenu.setContentAreaFilled(false);
         btnMenu.setFocusPainted(false);
 
         btnCapitulos.setFont(new java.awt.Font("SansSerif", 1, 15)); // NOI18N
         btnCapitulos.setForeground(new java.awt.Color(22, 45, 65));
-        btnCapitulos.setText("Capítulos");
+        btnCapitulos.setIcon(new javax.swing.ImageIcon(getClass().getResource("/buttoms/iconCapitulos.png"))); // NOI18N
+        btnCapitulos.setBorder(null);
+        btnCapitulos.setBorderPainted(false);
+        btnCapitulos.setContentAreaFilled(false);
         btnCapitulos.setFocusPainted(false);
 
         btnAnterior.setFont(new java.awt.Font("SansSerif", 1, 15)); // NOI18N
         btnAnterior.setForeground(new java.awt.Color(22, 45, 65));
-        btnAnterior.setText("Anterior");
+        btnAnterior.setIcon(new javax.swing.ImageIcon(getClass().getResource("/buttoms/iconAnterior.png"))); // NOI18N
+        btnAnterior.setBorderPainted(false);
+        btnAnterior.setContentAreaFilled(false);
         btnAnterior.setFocusPainted(false);
 
         btnSiguiente.setFont(new java.awt.Font("SansSerif", 1, 15)); // NOI18N
         btnSiguiente.setForeground(new java.awt.Color(22, 45, 65));
-        btnSiguiente.setText("Siguiente");
+        btnSiguiente.setIcon(new javax.swing.ImageIcon(getClass().getResource("/buttoms/iconSiguiente.png"))); // NOI18N
+        btnSiguiente.setBorder(null);
+        btnSiguiente.setBorderPainted(false);
+        btnSiguiente.setContentAreaFilled(false);
         btnSiguiente.setFocusPainted(false);
 
         btnActividad.setBackground(new java.awt.Color(19, 92, 113));
         btnActividad.setFont(new java.awt.Font("SansSerif", 1, 15)); // NOI18N
         btnActividad.setForeground(new java.awt.Color(255, 255, 255));
-        btnActividad.setText("Ir a actividades");
+        btnActividad.setIcon(new javax.swing.ImageIcon(getClass().getResource("/buttoms/iconActividad.png"))); // NOI18N
+        btnActividad.setBorder(null);
+        btnActividad.setBorderPainted(false);
+        btnActividad.setContentAreaFilled(false);
         btnActividad.setFocusPainted(false);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
@@ -214,24 +229,29 @@ public class PanelContenido extends JPanel {
             .addGroup(layout.createSequentialGroup()
                 .addGap(24, 24, 24)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(scrollContenido, 0, 670, Short.MAX_VALUE)
                     .addGroup(layout.createSequentialGroup()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(lblMarca)
-                            .addComponent(lblTitulo)
-                            .addComponent(lblSubtitulo)
+                            .addComponent(scrollContenido, 0, 1304, Short.MAX_VALUE)
                             .addGroup(layout.createSequentialGroup()
-                                .addComponent(btnMenu)
-                                .addGap(12, 12, 12)
-                                .addComponent(btnCapitulos)
-                                .addGap(12, 12, 12)
-                                .addComponent(btnAnterior)
-                                .addGap(12, 12, 12)
-                                .addComponent(btnSiguiente)
-                                .addGap(12, 12, 12)
-                                .addComponent(btnActividad)))
-                        .addGap(0, 0, Short.MAX_VALUE)))
-                .addGap(24, 24, 24))
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addComponent(lblMarca)
+                                    .addGroup(layout.createSequentialGroup()
+                                        .addComponent(btnMenu)
+                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                        .addComponent(btnCapitulos)
+                                        .addGap(18, 18, 18)
+                                        .addComponent(btnAnterior)
+                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                        .addComponent(btnSiguiente)))
+                                .addGap(0, 0, Short.MAX_VALUE)))
+                        .addGap(24, 24, 24))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(lblTitulo)
+                            .addComponent(lblSubtitulo))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(btnActividad)
+                        .addGap(349, 349, 349))))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -239,19 +259,21 @@ public class PanelContenido extends JPanel {
                 .addGap(24, 24, 24)
                 .addComponent(lblMarca)
                 .addGap(12, 12, 12)
-                .addComponent(lblTitulo)
-                .addGap(12, 12, 12)
-                .addComponent(lblSubtitulo)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addComponent(lblTitulo)
+                        .addGap(12, 12, 12)
+                        .addComponent(lblSubtitulo))
+                    .addComponent(btnActividad, javax.swing.GroupLayout.PREFERRED_SIZE, 57, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(12, 12, 12)
                 .addComponent(scrollContenido, 0, 420, Short.MAX_VALUE)
-                .addGap(12, 12, 12)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(btnMenu, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnCapitulos, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnAnterior, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnSiguiente, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnActividad, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(24, 24, 24))
+                    .addComponent(btnCapitulos, javax.swing.GroupLayout.PREFERRED_SIZE, 57, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnMenu, javax.swing.GroupLayout.PREFERRED_SIZE, 57, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnAnterior, javax.swing.GroupLayout.PREFERRED_SIZE, 57, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnSiguiente, javax.swing.GroupLayout.PREFERRED_SIZE, 57, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(12, 12, 12))
         );
     }// </editor-fold>//GEN-END:initComponents
 

@@ -104,7 +104,7 @@ public class ControladorPrincipal {
     }
 
     public void cerrar() {
-        if (ventana.confirmar("¿Salir de Navega Seguro? Se perderá el progreso de esta sesión.")) {
+        if (ventana.confirmar("¿Salir de Navega Seguro?\nSe perderá el progreso de esta sesión.")) {
             actividad.detenerReloj();
             ventana.dispose();
         }
