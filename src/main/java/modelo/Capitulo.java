@@ -10,7 +10,7 @@ import java.util.ArrayList;
  *
  * @author javim
  */
-public class Capitulo {
+public class Capitulo extends ElementoLibro {
 
     private String objetivo;
     private String imagen;
@@ -19,6 +19,12 @@ public class Capitulo {
     private ArrayList<Seccion> secciones = new ArrayList<>();
     private ArrayList<Actividad> actividades = new ArrayList<>();
 
+    public Capitulo(int id, String titulo, String descripcion, String objetivo, String imagen) {
+        super(id, titulo, descripcion);
+        this.objetivo = objetivo;
+        this.imagen = imagen;
+    }
+    
     //Métodos Getters
     public String getObjetivo() {
         return objetivo;
