@@ -13,7 +13,6 @@ public class PanelAcercaDe extends JPanel {
         btnMenu.addActionListener(e -> menu.run());
     }
 
-    /** Código generado para el formulario. Modificar desde la pestaña Design. */
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
@@ -87,7 +86,7 @@ public class PanelAcercaDe extends JPanel {
             .addGroup(layout.createSequentialGroup()
                 .addGap(24, 24, 24)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(scrollContenido, 0, 670, Short.MAX_VALUE)
+                    .addComponent(scrollContenido, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addGroup(layout.createSequentialGroup()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addComponent(lblMarca)
