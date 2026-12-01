@@ -11,8 +11,8 @@ import java.util.ArrayList;
  * @author javim
  */
 public class Progreso {
+   
     // -1: pendiente; 0 o más: índice de la opción que se seleccionó.
-
     private final int[][] respuestas;
     private final int[][] puntajesPorActividad;
     private final boolean[][] aciertos;

@@ -13,18 +13,29 @@ public class SeleccionUnica extends Actividad {
     private String[] opciones;
     private int indiceCorrecto;
 
-    @Override
-    public String obtenerInstrucciones() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    public SeleccionUnica(int id, String enunciado, String[] opciones, int indiceCorrecto, int puntos, String explicacion, boolean reloj) {
+        super(id, "Selección única", enunciado, puntos, explicacion, reloj);
+        this.opciones = opciones.clone();
+        this.indiceCorrecto = indiceCorrecto;
     }
 
     @Override
     public String[] getOpciones() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        return opciones.clone();
     }
 
     @Override
     public int getIndiceCorrecto() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        return indiceCorrecto;
+    }
+
+    @Override
+    public String obtenerInstrucciones() {
+        return "Selecciona una sola respuesta.";
+    }
+
+    @Override
+    public boolean verificarRespuesta(int respuesta) {
+        return respuesta == indiceCorrecto;
     }
 }
