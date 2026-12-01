@@ -2,7 +2,9 @@ package vista;
 
 import javax.swing.*;
 import java.util.function.IntConsumer;
+
 public class PanelCapitulos extends JPanel {
+
     // Constructor sin parámetros para el diseñador gráfico de NetBeans.
     public PanelCapitulos() {
         initComponents();
@@ -27,16 +29,19 @@ public class PanelCapitulos extends JPanel {
         for (int i = botones.length; i < titulos.length; i++) {
             final int indice = i;
             JPanel fila = new JPanel(new java.awt.FlowLayout(java.awt.FlowLayout.LEFT));
-            JButton boton = Estilo.principal((i + 1) + ". " + titulos[i], () -> abrir.accept(indice));
+            JButton boton = new JButton((i + 1) + ". " + titulos[i]);
+            boton.addActionListener(e -> abrir.accept(indice));
+
             fila.add(boton);
-            fila.add(Estilo.etiqueta(estados[i]));
-            panelExtras.add(fila);
+            fila.add(new JLabel(estados[i]));
         }
         panelExtras.setVisible(titulos.length > botones.length);
         btnMenu.addActionListener(e -> menu.run());
     }
 
-    /** Código generado para el formulario. Modificar desde la pestaña Design. */
+    /**
+     * Código generado para el formulario. Modificar desde la pestaña Design.
+     */
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
