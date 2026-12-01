@@ -8,11 +8,19 @@ package modelo;
  *
  * @author javim
  */
-public abstract class Actividad {
+public abstract class Actividad extends ElementoLibro implements Evaluable {
 
     private int puntaje;
     private String retroalimentacion;
     private boolean cronometrada;
+
+    public Actividad(int id, String titulo, String enunciado, int puntaje,
+            String retroalimentacion, boolean cronometrada) {
+        super(id, titulo, enunciado);
+        this.puntaje = puntaje;
+        this.retroalimentacion = retroalimentacion;
+        this.cronometrada = cronometrada;
+    }
 
     public int getPuntaje() {
         return puntaje;
@@ -25,12 +33,17 @@ public abstract class Actividad {
     public boolean isCronometrada() {
         return cronometrada;
     }
-    
+
     //Métodos abstractos de la clase Actividad
     public abstract String obtenerInstrucciones();
+
     public abstract String[] getOpciones();
+
     public abstract int getIndiceCorrecto();
     
-    
+    @Override
+    public int calcularPuntaje(int respuesta) {
+        return verificarRespuesta(respuesta) ? puntaje : 0;
+    }
 
 }
