@@ -3,6 +3,7 @@ package vista;
 import javax.swing.*;
 
 public class PanelRetroalimentacion extends JPanel {
+
     // Constructor sin parámetros para el diseñador gráfico de NetBeans.
     public PanelRetroalimentacion() {
         initComponents();
@@ -12,7 +13,11 @@ public class PanelRetroalimentacion extends JPanel {
         this();
         lblTitulo.setText(correcta ? "¡Respuesta correcta!" : "Respuesta incorrecta");
         lblEstado.setText(correcta ? "¡Bien hecho!" : "Veamos la mejor opción");
-        lblEstado.setForeground(correcta ? Estilo.VERDE : Estilo.ROJO);
+        if (correcta) {
+            lblEstado.setForeground(new java.awt.Color(18, 109, 78));
+        } else {
+            lblEstado.setForeground(new java.awt.Color(158, 48, 49));
+        }
         txtPregunta.setText(pregunta);
         lblElegida.setText("Tu respuesta: " + elegida);
         lblEsperada.setText("Respuesta correcta: " + esperada);
@@ -23,7 +28,9 @@ public class PanelRetroalimentacion extends JPanel {
         btnContinuar.addActionListener(e -> continuar.run());
     }
 
-    /** Código generado para el formulario. Modificar desde la pestaña Design. */
+    /**
+     * Código generado para el formulario. Modificar desde la pestaña Design.
+     */
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
