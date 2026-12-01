@@ -8,24 +8,34 @@ package modelo;
  *
  * @author javim
  */
-public class EscenarioSeguro extends Actividad{
-    
+public class EscenarioSeguro extends Actividad {
+
     private String[] opciones;
     private int accionRecomendada;
-    
+
+    public EscenarioSeguro(int id, String enunciado, String[] opciones, int accionRecomendada, int puntos, String explicacion, boolean reloj) {
+        super(id, "Escenario seguro", enunciado, puntos, explicacion, reloj);
+        this.opciones = opciones.clone();
+        this.accionRecomendada = accionRecomendada;
+    }
+
     @Override
     public String obtenerInstrucciones() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        return "Lee la situación y elige la acción más segura.";
     }
 
     @Override
     public String[] getOpciones() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        return opciones.clone();
     }
 
     @Override
     public int getIndiceCorrecto() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        return accionRecomendada;
     }
-    
+
+    @Override
+    public boolean verificarRespuesta(int respuesta) {
+        return respuesta == accionRecomendada;
+    }
 }

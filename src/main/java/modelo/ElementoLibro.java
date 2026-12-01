@@ -32,4 +32,8 @@ public abstract class ElementoLibro {
     public String getDescripcion() {
         return descripcion;
     }
+
+    public String obtenerResumen() {
+        return titulo + ": " + descripcion;
+    }
 }
