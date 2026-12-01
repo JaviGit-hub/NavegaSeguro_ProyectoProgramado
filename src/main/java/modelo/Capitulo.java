@@ -24,7 +24,7 @@ public class Capitulo extends ElementoLibro {
         this.objetivo = objetivo;
         this.imagen = imagen;
     }
-    
+
     //Métodos Getters
     public String getObjetivo() {
         return objetivo;
@@ -33,18 +33,40 @@ public class Capitulo extends ElementoLibro {
     public String getImagen() {
         return imagen;
     }
-    
+
+    public Seccion getSeccion(int i) {
+        return secciones.get(i);
+    }
+
+    public Actividad getActividad(int i) {
+        return actividades.get(i);
+    }
+
+    //Método para agregar secciones
     public void agregarSeccion(Seccion s) {
         secciones.add(s);
     }
-    
+
+    //Método para agregar actividades
     public void agregarActividad(Actividad a) {
         actividades.add(a);
     }
 
+    //Métodos para retornar la cantidad de secciones y actividades dentro de sus ArrayList
+    public int cantidadSecciones() {
+        return secciones.size();
+    }
+
+    public int cantidadActividades() {
+        return actividades.size();
+    }
+
+    //Método para calcular el puntaje de la sesión
     public int puntajeMaximo() {
         int total = 0;
-
+        for (Actividad a : actividades) {
+            total += a.getPuntaje();
+        }
         return total;
     }
 
