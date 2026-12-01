@@ -4,10 +4,37 @@
  */
 package modelo;
 
+import java.util.ArrayList;
+
 /**
  *
  * @author javim
  */
 public class LibroInteractivo {
+
+    private ArrayList<Capitulo> capitulos = new ArrayList<>();
+
+    public LibroInteractivo() {
+    }
+
+    public Capitulo getCapitulo(int c) {
+        return capitulos.get(c);
+    }
+
+    public int cantidadCapitulos() {
+        return capitulos.size();
+    }
+
+    public int totalActividades() {
+        int n = 0;
+        return n;
+    }
+
+    public int puntajeMaximo() {
+        int puntaje = 0;
+        return puntaje;
+    }
     
+    
+
 }

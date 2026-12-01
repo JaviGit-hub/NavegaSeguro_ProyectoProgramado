@@ -8,6 +8,24 @@ package modelo;
  *
  * @author javim
  */
-public class EscenarioSeguro {
+public class EscenarioSeguro extends Actividad{
+    
+    private String[] opciones;
+    private int accionRecomendada;
+    
+    @Override
+    public String obtenerInstrucciones() {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
+
+    @Override
+    public String[] getOpciones() {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
+
+    @Override
+    public int getIndiceCorrecto() {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
     
 }
