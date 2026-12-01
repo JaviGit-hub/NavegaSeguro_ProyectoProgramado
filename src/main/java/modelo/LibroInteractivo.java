@@ -13,8 +13,11 @@ import java.util.ArrayList;
 public class LibroInteractivo {
 
     private ArrayList<Capitulo> capitulos = new ArrayList<>();
+    private Progreso progreso;
 
     public LibroInteractivo() {
+        ContenidoLibro.cargar(capitulos);
+        progreso = new Progreso(capitulos);
     }
 
     public Capitulo getCapitulo(int c) {
@@ -34,7 +37,5 @@ public class LibroInteractivo {
         int puntaje = 0;
         return puntaje;
     }
-    
-    
 
 }
