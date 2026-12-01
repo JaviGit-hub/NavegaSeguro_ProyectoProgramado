@@ -33,6 +33,14 @@ public class Capitulo extends ElementoLibro {
     public String getImagen() {
         return imagen;
     }
+    
+    public void agregarSeccion(Seccion s) {
+        secciones.add(s);
+    }
+    
+    public void agregarActividad(Actividad a) {
+        actividades.add(a);
+    }
 
     public int puntajeMaximo() {
         int total = 0;
