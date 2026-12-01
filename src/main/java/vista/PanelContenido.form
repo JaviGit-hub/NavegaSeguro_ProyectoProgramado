@@ -24,31 +24,24 @@
           <Group type="102" attributes="0">
               <EmptySpace min="24" pref="24" max="24" attributes="0"/>
               <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="scrollContenido" min="0" pref="670" max="32767" attributes="0"/>
                   <Group type="102" attributes="0">
-                      <Component id="lblMarca" min="-2" max="-2" attributes="0"/>
-                      <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-                  </Group>
-                  <Group type="102" attributes="0">
-                      <Component id="lblTitulo" min="-2" max="-2" attributes="0"/>
-                      <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-                  </Group>
-                  <Group type="102" attributes="0">
-                      <Component id="lblSubtitulo" min="-2" max="-2" attributes="0"/>
-                      <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-                  </Group>
-                  <Group type="102" attributes="0">
-                      <Component id="scrollContenido" min="0" pref="670" max="32767" attributes="0"/>
-                  </Group>
-                  <Group type="102" attributes="0">
-                      <Component id="btnMenu" min="-2" max="-2" attributes="0"/>
-                      <EmptySpace min="12" pref="12" max="12" attributes="0"/>
-                      <Component id="btnCapitulos" min="-2" max="-2" attributes="0"/>
-                      <EmptySpace min="12" pref="12" max="12" attributes="0"/>
-                      <Component id="btnAnterior" min="-2" max="-2" attributes="0"/>
-                      <EmptySpace min="12" pref="12" max="12" attributes="0"/>
-                      <Component id="btnSiguiente" min="-2" max="-2" attributes="0"/>
-                      <EmptySpace min="12" pref="12" max="12" attributes="0"/>
-                      <Component id="btnActividad" min="-2" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Component id="lblMarca" min="-2" max="-2" attributes="0"/>
+                          <Component id="lblTitulo" min="-2" max="-2" attributes="0"/>
+                          <Component id="lblSubtitulo" min="-2" max="-2" attributes="0"/>
+                          <Group type="102" attributes="0">
+                              <Component id="btnMenu" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="12" pref="12" max="12" attributes="0"/>
+                              <Component id="btnCapitulos" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="12" pref="12" max="12" attributes="0"/>
+                              <Component id="btnAnterior" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="12" pref="12" max="12" attributes="0"/>
+                              <Component id="btnSiguiente" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="12" pref="12" max="12" attributes="0"/>
+                              <Component id="btnActividad" min="-2" max="-2" attributes="0"/>
+                          </Group>
+                      </Group>
                       <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
                   </Group>
               </Group>
@@ -60,21 +53,13 @@
       <Group type="103" groupAlignment="0" attributes="0">
           <Group type="102" attributes="0">
               <EmptySpace min="24" pref="24" max="24" attributes="0"/>
-              <Group type="103" groupAlignment="0" attributes="0">
-                  <Component id="lblMarca" min="-2" max="-2" attributes="0"/>
-              </Group>
+              <Component id="lblMarca" min="-2" max="-2" attributes="0"/>
               <EmptySpace min="12" pref="12" max="12" attributes="0"/>
-              <Group type="103" groupAlignment="0" attributes="0">
-                  <Component id="lblTitulo" min="-2" max="-2" attributes="0"/>
-              </Group>
+              <Component id="lblTitulo" min="-2" max="-2" attributes="0"/>
               <EmptySpace min="12" pref="12" max="12" attributes="0"/>
-              <Group type="103" groupAlignment="0" attributes="0">
-                  <Component id="lblSubtitulo" min="-2" max="-2" attributes="0"/>
-              </Group>
+              <Component id="lblSubtitulo" min="-2" max="-2" attributes="0"/>
               <EmptySpace min="12" pref="12" max="12" attributes="0"/>
-              <Group type="103" groupAlignment="0" attributes="0">
-                  <Component id="scrollContenido" min="0" pref="420" max="32767" attributes="0"/>
-              </Group>
+              <Component id="scrollContenido" min="0" pref="420" max="32767" attributes="0"/>
               <EmptySpace min="12" pref="12" max="12" attributes="0"/>
               <Group type="103" groupAlignment="0" attributes="0">
                   <Component id="btnMenu" min="-2" pref="39" max="-2" attributes="0"/>
@@ -142,34 +127,21 @@
                   <Group type="102" attributes="0">
                       <EmptySpace min="16" pref="16" max="16" attributes="0"/>
                       <Group type="103" groupAlignment="0" attributes="0">
-                          <Group type="102" attributes="0">
-                              <Component id="lblObjetivo" min="-2" max="-2" attributes="0"/>
-                              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-                          </Group>
-                          <Group type="102" attributes="0">
-                              <Component id="txtObjetivo" min="0" pref="670" max="32767" attributes="0"/>
-                          </Group>
+                          <Component id="txtObjetivo" min="0" max="32767" attributes="0"/>
                           <Group type="102" attributes="0">
                               <Component id="lblImagen" min="-2" pref="180" max="-2" attributes="0"/>
                               <EmptySpace min="8" pref="8" max="8" attributes="0"/>
-                              <Component id="txtContenido" min="0" pref="480" max="32767" attributes="0"/>
+                              <Component id="txtContenido" min="0" max="32767" attributes="0"/>
                           </Group>
+                          <Component id="txtEjemplo" min="0" max="32767" attributes="0"/>
+                          <Component id="txtConsejo" min="0" max="32767" attributes="0"/>
                           <Group type="102" attributes="0">
-                              <Component id="lblEjemplo" min="-2" max="-2" attributes="0"/>
-                              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-                          </Group>
-                          <Group type="102" attributes="0">
-                              <Component id="txtEjemplo" min="0" pref="670" max="32767" attributes="0"/>
-                          </Group>
-                          <Group type="102" attributes="0">
-                              <Component id="lblConsejo" min="-2" max="-2" attributes="0"/>
-                              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-                          </Group>
-                          <Group type="102" attributes="0">
-                              <Component id="txtConsejo" min="0" pref="670" max="32767" attributes="0"/>
-                          </Group>
-                          <Group type="102" attributes="0">
-                              <Component id="btnResultados" min="-2" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Component id="lblObjetivo" min="-2" max="-2" attributes="0"/>
+                                  <Component id="lblEjemplo" min="-2" max="-2" attributes="0"/>
+                                  <Component id="lblConsejo" min="-2" max="-2" attributes="0"/>
+                                  <Component id="btnResultados" min="-2" max="-2" attributes="0"/>
+                              </Group>
                               <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
                           </Group>
                       </Group>
@@ -181,40 +153,25 @@
               <Group type="103" groupAlignment="0" attributes="0">
                   <Group type="102" attributes="0">
                       <EmptySpace min="16" pref="16" max="16" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="lblObjetivo" min="-2" max="-2" attributes="0"/>
-                      </Group>
+                      <Component id="lblObjetivo" min="-2" max="-2" attributes="0"/>
                       <EmptySpace min="8" pref="8" max="8" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="txtObjetivo" min="-2" pref="54" max="-2" attributes="0"/>
-                      </Group>
+                      <Component id="txtObjetivo" min="-2" pref="54" max="-2" attributes="0"/>
                       <EmptySpace min="8" pref="8" max="8" attributes="0"/>
                       <Group type="103" groupAlignment="0" attributes="0">
                           <Component id="lblImagen" min="-2" max="-2" attributes="0"/>
                           <Component id="txtContenido" min="-2" pref="146" max="-2" attributes="0"/>
                       </Group>
                       <EmptySpace min="8" pref="8" max="8" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="lblEjemplo" min="-2" max="-2" attributes="0"/>
-                      </Group>
+                      <Component id="lblEjemplo" min="-2" max="-2" attributes="0"/>
                       <EmptySpace min="8" pref="8" max="8" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="txtEjemplo" min="-2" pref="54" max="-2" attributes="0"/>
-                      </Group>
+                      <Component id="txtEjemplo" min="-2" pref="54" max="-2" attributes="0"/>
                       <EmptySpace min="8" pref="8" max="8" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="lblConsejo" min="-2" max="-2" attributes="0"/>
-                      </Group>
+                      <Component id="lblConsejo" min="-2" max="-2" attributes="0"/>
                       <EmptySpace min="8" pref="8" max="8" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="txtConsejo" min="-2" pref="54" max="-2" attributes="0"/>
-                      </Group>
+                      <Component id="txtConsejo" min="-2" pref="54" max="-2" attributes="0"/>
                       <EmptySpace min="8" pref="8" max="8" attributes="0"/>
-                      <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="btnResultados" min="-2" pref="39" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-                      <EmptySpace min="16" pref="16" max="16" attributes="0"/>
+                      <Component id="btnResultados" min="-2" pref="39" max="-2" attributes="0"/>
+                      <EmptySpace min="0" pref="16" max="32767" attributes="0"/>
                   </Group>
               </Group>
             </DimensionLayout>
