@@ -9,5 +9,9 @@ package modelo;
  * @author javim
  */
 public interface Evaluable {
-    
+
+    boolean verificarRespuesta(int respuesta);
+
+    int calcularPuntaje(int respuesta);
+
 }
