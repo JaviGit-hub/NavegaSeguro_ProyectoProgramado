@@ -9,24 +9,37 @@ package modelo;
  * @author javim
  */
 public class VerdaderoFalso extends Actividad {
-    
+
     private boolean respuestaCorrecta;
 
-    @Override
-    public String obtenerInstrucciones() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    public VerdaderoFalso(int id, String enunciado, boolean correcta, int puntos, String explicacion, boolean reloj) {
+        super(id, "Verdadero o falso", enunciado, puntos, explicacion, reloj);
+        respuestaCorrecta = correcta;
     }
 
     @Override
     public String[] getOpciones() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        return new String[]{"Verdadero", "Falso"};
     }
 
     @Override
     public int getIndiceCorrecto() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        return respuestaCorrecta ? 0 : 1;
     }
-    
-    
-    
+
+    @Override
+    public String obtenerInstrucciones() {
+        return "Determina si la afirmación es verdadera o falsa.";
+    }
+
+    @Override
+    public boolean verificarRespuesta(int respuesta) {
+        if (respuesta == 0) {
+            return respuestaCorrecta;
+        }
+        if (respuesta == 1) {
+            return !respuestaCorrecta;
+        }
+        return false;
+    }
 }
