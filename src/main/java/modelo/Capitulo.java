@@ -11,12 +11,14 @@ import java.util.ArrayList;
  * @author javim
  */
 public class Capitulo {
-    
+
     private String objetivo;
     private String imagen;
-    
+
+    //ArrayList
+    private ArrayList<Seccion> secciones = new ArrayList<>();
     private ArrayList<Actividad> actividades = new ArrayList<>();
-    
+
     //Métodos Getters
     public String getObjetivo() {
         return objetivo;
@@ -25,12 +27,11 @@ public class Capitulo {
     public String getImagen() {
         return imagen;
     }
-    
-    public int puntajeMaximo(){
+
+    public int puntajeMaximo() {
         int total = 0;
-        
+
         return total;
     }
-    
-    
+
 }
