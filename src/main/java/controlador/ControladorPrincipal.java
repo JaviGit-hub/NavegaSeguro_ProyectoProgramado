@@ -1,27 +1,34 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
 package controlador;
 
-import navegaseguro.modelo.*;
-import navegaseguro.vista.*;
+import modelo.*;
+import vista.*;
 import javax.swing.*;
 import java.util.HashMap;
 import java.net.URL;
 import java.util.concurrent.ExecutionException;
 
+/**
+ *
+ * @author javim
+ */
 public class ControladorPrincipal {
 
-    private final LibroInteractivo libro = new LibroInteractivo();
-    private final VentanaPrincipal ventana;
-    private final ControladorNavegacion navegacion;
-    private final ControladorActividad actividad;
-    private final ControladorProgreso progreso;
-    private final HashMap<String, ImageIcon> imagenes = new HashMap<>();
+    private LibroInteractivo libro = new LibroInteractivo();
+    private VentanaPrincipal ventana;
+    private ControladorNavegacion navegacion;
+    private ControladorActividad actividad;
+    private ControladorProgreso progreso;
+    private HashMap<String, ImageIcon> imagenes = new HashMap<>();
 
     public static void iniciar() {
         SwingUtilities.invokeLater(() -> new ControladorPrincipal().mostrar());
     }
 
     public ControladorPrincipal() {
-        Estilo.configurar();
         ventana = new VentanaPrincipal(this::cerrar);
         navegacion = new ControladorNavegacion(this);
         actividad = new ControladorActividad(this);
