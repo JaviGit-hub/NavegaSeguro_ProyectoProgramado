@@ -13,8 +13,8 @@ public class Seccion extends ElementoLibro {
     private String ejemplo;
     private String consejo;
 
-    public Seccion(int id, String titulo, String descripcion) {
-        super(id, titulo, descripcion);
+   public Seccion(int id, String titulo, String texto, String ejemplo, String consejo) {
+        super(id, titulo, texto);
         this.ejemplo = ejemplo;
         this.consejo = consejo;
     }
